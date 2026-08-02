@@ -32,8 +32,8 @@ No es necesario instalar PHP, Composer, Laravel o un servidor web en el sistema 
 ## 1. Clonar el repositorio
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd <NOMBRE_DEL_REPOSITORIO>
+git clone https://github.com/RDCFlores/turismo-sv.git
+cd turismo-sv
 ```
 
 ## 2. Levantar los contenedores
